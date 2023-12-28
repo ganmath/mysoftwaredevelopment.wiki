@@ -27,6 +27,7 @@ spec:
       - name: plain
         port: 9092
         type: internal
+        tls: true
       - name: tls
         port: 9093
         type: internal
